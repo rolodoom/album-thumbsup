@@ -1,0 +1,15 @@
+{
+  "name": "album-thumbsup",
+  "version": "1.0.0",
+  "description": "This repository generates a static photo album website using Thumbsup executed via Docker Compose.",
+  "main": "index.js",
+  "scripts": {
+    "serve": "live-server dist --port=8080"
+  },
+  "keywords": [],
+  "author": "rolodoom",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

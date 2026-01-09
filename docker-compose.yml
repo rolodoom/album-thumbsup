@@ -1,0 +1,10 @@
+services:
+  thumbsup:
+    image: ghcr.io/thumbsup/thumbsup
+    container_name: thumbsup-build
+    user: '${UID}:${GID}'
+    volumes:
+      - ./photos:/input:ro
+      - ./dist:/output
+      - ./bin/run.sh:/run.sh:ro
+    command: ['sh', '/run.sh']
